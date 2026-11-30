@@ -1,4 +1,6 @@
 {
+    "name": "g-theo18/r507-tp2-ci",
+    "description": "TP2 R507 - Intégration continue avec GitHub Actions",
     "type": "project",
     "license": "proprietary",
     "minimum-stability": "dev",
